@@ -181,5 +181,6 @@ was measured and why the app works the way it does.
 
 ## License
 
-[MIT](LICENSE). Microsoft Teams is a trademark of Microsoft. OnlineStatusBuddy is an independent
-project and is not affiliated with, endorsed by or supported by Microsoft.
+[MIT](LICENSE). Microsoft Teams is a trademark of Microsoft, and Slack is a trademark of Slack
+Technologies. The names of the other chat apps belong to their owners. OnlineStatusBuddy is an independent
+project and is not affiliated with, endorsed by or supported by any of them.
