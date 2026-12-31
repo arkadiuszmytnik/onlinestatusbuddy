@@ -1,4 +1,4 @@
-<img src="docs/icon.png" width="128" alt="">
+<img src="docs/icon.png" width="128" alt="A speech bubble that is a steaming mug, with three dots, the last one green">
 
 # OnlineStatusBuddy
 
@@ -7,6 +7,8 @@
 You go to make coffee, your status turns yellow, and you worry that someone thinks you are not
 working. If that sounds familiar, this app is for you: it keeps your status from going yellow, so
 you can take a break in peace.
+
+<img src="docs/menu.png" width="720" alt="The app in the menu bar, with its menu open. The first line says Keeping Your Status. The schedule next to it is set to Monday to Friday, from 9:00 AM to 6:00 PM.">
 
 It can also look after your status all day. That is useful when you want clients to see that they
 can write to you at any time. Set a schedule, and it works only on the days and hours you choose.
@@ -99,6 +101,8 @@ The first line says what the app is doing. The cup in the menu bar steams while 
 macOS 15 and later) and is dimmed whenever it is not.
 
 ## Updates
+
+<img src="docs/update.png" width="560" alt="An alert of the app: OnlineStatusBuddy 0.2.0 is available, with the buttons Later and Install.">
 
 The app connects to nothing by itself. Two items in the menu change that, and only GitHub is ever
 contacted:
